@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="StudyBridge — a focused, friendly workspace for students to plan, study and make progress.">
+<title>StudyBridge — Your study space</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="sidebar">
+  <a class="logo" href="#"><span class="logo-icon">s.</span><span>studybridge</span></a>
+  <p class="nav-label">WORKSPACE</p>
+  <a class="nav active" href="#overview"><span>⌂</span> Overview</a>
+  <a class="nav" href="#planner"><span>▤</span> My tasks</a>
+  <a class="nav" href="#focus"><span>◷</span> Focus room</a>
+  <a class="nav" href="#notes"><span>✎</span> My notes</a>
+  <div class="side-bottom"><div class="side-tip"><span class="spark">✦</span><b>A little reminder</b><p>You don't need a perfect day. Just one good next step.</p></div><div class="profile"><div class="avatar">S</div><div><b>Student workspace</b><small>Personal dashboard</small></div></div></div>
+</aside>
+<main>
+  <header class="top"><div><span class="date-label">YOUR PERSONAL WORKSPACE</span><h1>Good things take <em>focus.</em></h1></div><div class="top-right"><span class="today">◷ &nbsp; Your study space</span><div class="avatar">S</div></div></header>
+  <section id="overview" class="welcome">
+    <div><p class="eyebrow">A FRESH START, EVERY DAY</p><h2>Make room for<br>what matters.</h2><p>Plan your work, protect your focus, and keep moving forward — one task at a time.</p><a class="primary" href="#planner">Open my planner <span>↗</span></a></div>
+    <div class="welcome-art"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-card"><span class="art-check">✓</span><b>One thing at a time</b><small>You've got this.</small></div><div class="art-spark">✳</div><div class="art-dot"></div></div>
+  </section>
+  <section class="metrics">
+    <article><div class="metric-icon lilac">✓</div><div><small>COMPLETED TASKS</small><strong id="doneStat">0</strong><span>Little wins add up</span></div></article>
+    <article><div class="metric-icon peach">◷</div><div><small>FOCUS MINUTES</small><strong id="minutesStat">0</strong><span>Time well spent</span></div></article>
+    <article><div class="metric-icon green">✎</div><div><small>SAVED NOTES</small><strong id="notesStat">0</strong><span>Your ideas, kept safe</span></div></article>
+  </section>
+  <section id="planner" class="content-section"><div class="section-head"><div><span class="eyebrow">01 — PLAN YOUR DAY</span><h2>My tasks</h2><p>Get everything out of your head and into a plan.</p></div><span class="soft-tag">YOUR CHECKLIST</span></div>
+    <div class="surface"><form id="taskForm" class="task-form"><input id="taskInput" maxlength="90" placeholder="Add a task you want to finish..." required><select id="subject" aria-label="Task subject"><option>General</option><option>Computer Science</option><option>Mathematics</option><option>Languages</option><option>Science</option><option>Other</option></select><button class="primary">Add task <span>＋</span></button></form>
+    <div class="task-meta"><div class="filters"><button class="filter active" data-filter="all">All tasks</button><button class="filter" data-filter="active">To do</button><button class="filter" data-filter="done">Completed</button></div><small id="taskCount">0 tasks</small></div><div id="tasks" class="task-list"></div></div>
+  </section>
+  <section id="focus" class="content-section"><div class="section-head"><div><span class="eyebrow">02 — FIND YOUR FLOW</span><h2>Focus room</h2><p>Give one task your full attention for a little while.</p></div><span class="soft-tag">A QUIETER MOMENT</span></div>
+    <div class="focus-grid"><div class="surface timer-card"><div class="timer-head"><span class="eyebrow">FOCUS TIMER</span><span class="live"><i></i> READY WHEN YOU ARE</span></div><div class="timer-circle"><div><strong id="clock">25:00</strong><small id="mode">FOCUS SESSION</small></div></div><div class="timer-buttons"><button class="primary" id="start">Start session</button><button class="secondary" id="reset">Reset</button></div><div class="presets"><button class="preset active" data-min="25">25 min</button><button class="preset" data-min="15">15 min</button><button class="preset" data-min="5">5 min break</button></div></div>
+    <div class="surface focus-guide"><span class="eyebrow">A SIMPLE WAY TO BEGIN</span><h3>Make the first step small.</h3><div class="guide-row"><span>01</span><div><b>Choose one thing</b><p>Pick one clear task you can work on now.</p></div></div><div class="guide-row"><span>02</span><div><b>Clear a little space</b><p>Put distractions aside and get comfortable.</p></div></div><div class="guide-row"><span>03</span><div><b>Take a real break</b><p>Pause, stretch, and return when you're ready.</p></div></div><div class="gentle-note">✦ &nbsp; Progress is built from small, repeated efforts.</div></div></div>
+  </section>
+  <section id="notes" class="content-section"><div class="section-head"><div><span class="eyebrow">03 — SAVE YOUR THOUGHTS</span><h2>Quick notes</h2><p>Keep reminders, questions and ideas close by.</p></div><span class="soft-tag">YOUR IDEA CORNER</span></div><div class="surface"><form id="noteForm"><textarea id="noteInput" rows="3" maxlength="500" placeholder="What's on your mind?"></textarea><div class="note-actions"><small>Saved in this browser on this device.</small><button class="primary">Save note <span>＋</span></button></div></form><div id="notes" class="notes-grid"></div></div></section>
+  <footer><a class="logo" href="#"><span class="logo-icon">s.</span><span>studybridge</span></a><p>Made for the days when you need a little more focus.</p><small>Student-built project · 2026</small></footer>
+</main><div id="toast" role="status"></div><script src="script.js"></script>
+</body></html>
